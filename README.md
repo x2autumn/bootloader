@@ -18,5 +18,5 @@ Run ``` make all ```
 
 ## Display using qemu as a gtk window:
 ```bash
-qemu-system-x86_64 -display gtk -drive format=raw,file=./boot.bin
+qemu-system-x86_64 -display gtk -drive format=raw,file=./bin/boot.bin
 ```
