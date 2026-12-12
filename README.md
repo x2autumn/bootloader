@@ -1,2 +1,2 @@
-# bootloader
-Bootloader programmed in basic assembly and C 
+# Bootloader
+Bootloader programmed in basic Assembly and C 
