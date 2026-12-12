@@ -1,0 +1,34 @@
+POST - Power On Self Test
+    Checks if all components can recieve power and function fine 
+
+BIOS is loaded onto the RAM from the ROM
+    To start the search for the boot strap loader
+
+BIOS checks the boot order setting to find the boot device
+    Firmware looks for the master boot record (first 512 bytes of the boot device, boot sector... 55AA)
+
+Once it's located, it loads it into the memory and executes the code
+
+
+Real mode:
+    > 16 bit mode in which all x86 architecture CPUs start their execution
+    > Memory access is done using segmentation (segment:offset)
+
+        CS code segment
+        DS data segment
+        ES extra segment
+        SS stack segment
+        FS F segment
+        GS G segment
+
+    This mode isn't safe at all, a program can impact the kernel in this mode
+
+BIOS offers some functions in their docx, low level services to early PC system programmers 
+
+INT 0x10 = Video display function
+INT 0x13 = Mass storage access
+INT 0x15 = Memory size functions 
+INT 0x16 = Keyboard functions 
+
+Display as a gtk window:
+    qemu-system-x86_64 -display gtk -drive format=raw,file=./boot.bin
