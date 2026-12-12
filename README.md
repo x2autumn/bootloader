@@ -14,3 +14,9 @@ Install qemu-system-x86 for x86 architecture virtual machines
 sudo pacman -S qemu-system-x86
 ```
 
+Run ``` make all ```
+
+## Display using qemu as a gtk window:
+```bash
+qemu-system-x86_64 -display gtk -drive format=raw,file=./boot.bin
+```
